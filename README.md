@@ -38,9 +38,15 @@ Hey, I'm Palak — a B.Tech student interested in **Artificial Intelligence, Mac
 
 </div>
 
-## Projects
+## Featured Projects
 
-> I'm growing my portfolio through coursework and hands-on practice. More projects will be added here as they are completed.
+### 📊 [Student Performance Insights](./student-performance-insights/)
+Analyze illustrative student scores with Python and pandas. Explore subject averages and student-level summaries.
+Python · pandas · Data Analysis
+
+### 💡 [Smart Expense Categorizer](./smart-expense-categorizer/)
+A lightweight rule-based Python demo that sorts fictional everyday expense descriptions into categories and summarizes totals.
+Python · Rule-Based Logic
 
 ## GitHub Overview
 
