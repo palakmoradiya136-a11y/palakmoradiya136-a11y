@@ -18,12 +18,12 @@
 
 ## About
 
-Hey, I'm Palak — a B.Tech student interested in **Artificial Intelligence, Machine Learning, and Python development**.
+Hey, I'm Palak — a B.Tech student focused on **Artificial Intelligence, Machine Learning, and Python development**.
 
-- 🌱 Currently strengthening my Python and AI/ML fundamentals
-- 🧩 Enjoy learning by building practical projects
-- 📚 Curious about data, intelligent systems, and new technologies
-- 🎯 Working toward becoming a thoughtful, skilled developer
+- 🌱 Building my foundation in ML algorithms and Python
+- 🧪 Practicing model training, evaluation, and data analysis
+- 📚 Learning by creating hands-on projects
+- 🎯 Aspiring to grow into an AI/ML Engineer
 
 ## Tech I'm Exploring
 
@@ -31,22 +31,28 @@ Hey, I'm Palak — a B.Tech student interested in **Artificial Intelligence, Mac
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6C63FF?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
-## Featured Projects
+## Featured Machine Learning Projects
 
-### 📊 [Student Performance Insights](./student-performance-insights/)
-Analyze illustrative student scores with Python and pandas. Explore subject averages and student-level summaries.
-Python · pandas · Data Analysis
+### 🌸 [Iris Species Classifier](./iris-species-classifier/)
+Train a K-Nearest Neighbors classifier on the Iris dataset; evaluate its performance and predict a flower species from measurements.
+Python · scikit-learn · KNN · Classification
 
-### 💡 [Smart Expense Categorizer](./smart-expense-categorizer/)
-A lightweight rule-based Python demo that sorts fictional everyday expense descriptions into categories and summarizes totals.
-Python · Rule-Based Logic
+### 📚 [Study Score Predictor](./study-score-predictor/)
+A Linear Regression learning demo estimating scores from study hours, attendance, and previous score using clearly labeled synthetic data.
+Python · pandas · scikit-learn · Regression
+
+## Other Python Projects
+
+- [Student Performance Insights](./student-performance-insights/) — summary statistics for sample student marks (pandas, data analysis)
+- [Smart Expense Categorizer](./smart-expense-categorizer/) — rule-based categorization of fictional sample expenses (Python)
 
 ## GitHub Overview
 
